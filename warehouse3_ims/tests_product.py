@@ -1,5 +1,7 @@
+import sys, os
+sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
 import pytest
-from products import StockItem, BaseProduct
+from product import StockItem, BaseProduct
 
 def test_valid_item():
     p = StockItem('SKU-99', 'Router', 4500.0, 10, 'A', '4')
